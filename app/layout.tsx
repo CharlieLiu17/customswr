@@ -2,6 +2,7 @@ import './globals.css';
 import type { ReactNode } from 'react';
 import { isAdmin } from '@/lib/auth';
 import Nav from '@/components/Nav';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   title: 'Customs WR',
@@ -21,6 +22,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
       <Nav admin={admin} />
       <main>{children}</main>
       <footer>Made with ❤️ by Charlie Liu</footer>
+      <Analytics />
     </body></html>
   );
 }
